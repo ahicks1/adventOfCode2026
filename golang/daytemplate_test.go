@@ -15,7 +15,7 @@ func TestPartOne(t *testing.T) {
 }
 
 func TestPartTwo(t *testing.T) {
-	result := part1(test_input)
+	result := part2(test_input)
 	expected := 0
 	if result != expected {
 		t.Errorf("got %d, want %d", result, expected)

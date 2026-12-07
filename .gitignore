@@ -35,3 +35,5 @@ go.work.sum
 
 # AoC input files
 input.txt
+
+__debug_*

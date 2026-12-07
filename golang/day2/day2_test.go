@@ -7,8 +7,8 @@ import (
 const test_input = ``
 
 func TestPartOne(t *testing.T) {
-	result := part1(test_input)
-	expected := 0
+	result := part1("obbvb")
+	expected := 16
 	if result != expected {
 		t.Errorf("got %d, want %d", result, expected)
 	}
